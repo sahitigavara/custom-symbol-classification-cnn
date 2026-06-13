@@ -27,6 +27,7 @@ DATASET:
   Result:
      - Training accuracy: 100%
      - Validation accuracy: 100%
+
  
   2. High LR experiment
      - Learning Rate: 0.1

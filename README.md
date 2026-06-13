@@ -39,7 +39,7 @@ DATASET:
       The model failed to converge because the learning rate was too high.
 
   3. No Dropout Experiment
-     - Dropout: 0.3
+     - Dropout: 0.0
     
   Result:
      - Training accuracy: 100%
@@ -54,8 +54,3 @@ DATASET:
   - High learning rate caused training failure.
   - Dropout had little impact.
   - CNNs were effective at distinguishing hand drawn symbols
- 
-  CHALLENGES
-  - Understanding CNN architecture.
-  - Learning how learning rate affects optimization.
-  - Creating and organizing a custom dataset.
